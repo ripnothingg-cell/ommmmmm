@@ -1,12 +1,12 @@
 {
   "bot-account": {
-    "username": "BotUser 01",
+    "username": "vathsa",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "ip.aternos.me",
-    "port": 00000,
+    "ip": "SUPERcoolBacconx.aternos.me",
+    "port":23847 ,
     "try-creative": false
   },
   "position": {
@@ -59,7 +59,7 @@
   "modules": {
     "avoidMobs": true,
     "combat": true,
-    "beds": false,
+    "beds": true,
     "chat": true,
     "console-commands": true
   },
@@ -68,8 +68,8 @@
     "auto-eat": true
   },
   "beds": {
-    "pick-up-day": false,
-    "place-night": false
+    "pick-up-day":true,
+    "place-night":true 
   },
   "chat": {
     "respond": true,
